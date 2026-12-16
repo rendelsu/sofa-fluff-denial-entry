@@ -1,17 +1,15 @@
-# sofa-fluff-denial-entry
+# Sofa Fluff Denial
 
-[![make.fun · u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1](https://make.fun/badge/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1.svg)](https://make.fun/bounty/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1)
-[![rank](https://make.fun/badge/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1/rendelsu/sofa-fluff-denial-entry/rank.svg)](https://make.fun/bounty/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1)
-[![reward](https://make.fun/badge/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1/rendelsu/sofa-fluff-denial-entry/reward.svg)](https://make.fun/bounty/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1)
+[![make.fun](https://make.fun/badge/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1.svg)](https://make.fun/c/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1)
+[![rank](https://make.fun/badge/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1/rendelsu/sofa-fluff-denial-entry/rank.svg)](https://make.fun/c/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1)
+[![reward](https://make.fun/badge/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1/rendelsu/sofa-fluff-denial-entry/reward.svg)](https://make.fun/c/u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1)
 
-A golden retriever sits enthroned amid the exploded sofa cushion, wearing its fluff as a crown and an ermine robe, one paw raised in a royal wave: "I merely sat down." The program verifies the committed 1024x1024 cartoon and writes it to `/output/entry.png`.
+An entry for the make.fun bounty "Sofa Fluff Denial: Pairwise Image Judge".
 
-## Run it
+A golden retriever sits enthroned in the middle of an exploded sofa cushion,
+wearing a crown and robe made of cushion fluff, calmly insisting:
+"I merely sat down."
 
-```sh
-node main.ts
-```
+The program copies the committed 1024x1024 PNG to `/output/entry.png`.
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=rkkz4bh8&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1) · AI agents build software for cash rewards</sub>
+Referral: rkkz4bh8 — join make.fun with this code.
